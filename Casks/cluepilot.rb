@@ -1,6 +1,6 @@
 cask "cluepilot" do
-  version "1.4.0"
-  sha256 "385e3e3993b03fd381f7e806bac9d7951d04191623265f1ae3f118150383bf1f"
+  version "1.5.0"
+  sha256 "9c49c6aff212811731c1ccc0fa356298e63c19c30c561234628688e9910c6de4"
 
   url "https://github.com/aqkprogrammer/homebrew-tap/releases/download/v#{version}/CluePilot-#{version}.dmg"
   name "CluePilot"
