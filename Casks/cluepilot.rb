@@ -1,11 +1,11 @@
 cask "cluepilot" do
-  version "1.5.0"
-  sha256 "9c49c6aff212811731c1ccc0fa356298e63c19c30c561234628688e9910c6de4"
+  version "1.5.1"
+  sha256 "abf283de945191d74c4f730a5225ee7201f74070110e1fd9c5a4922c19dfec80"
 
   url "https://github.com/aqkprogrammer/homebrew-tap/releases/download/v#{version}/CluePilot-#{version}.dmg"
   name "CluePilot"
   desc "Private interview preparation copilot that uses your own AI key"
-  homepage "https://cluepilot-phi.vercel.app/"
+  homepage "https://cluepilot.onrender.com/"
 
   livecheck do
     url :url
